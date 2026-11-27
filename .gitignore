@@ -1,0 +1,20 @@
+# Dữ liệu ảnh và tài liệu gốc
+/image_raw/
+*.docx
+*.pdf
+*.pptx
+
+# File Python sinh ra khi chạy
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Kết quả huấn luyện hoặc chạy thử mới
+/runs/
+# Các bản mã và model trước bản cuối
+/code/
+/code v2/
+/code v3/
+/gate_controller/
+/best_v1.pt
