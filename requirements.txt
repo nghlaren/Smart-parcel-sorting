@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+numpy
+pyserial
+Flask
+lgpio
+luma.oled
+Pillow
+sshkeyboard
