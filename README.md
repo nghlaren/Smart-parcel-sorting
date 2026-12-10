@@ -4,6 +4,16 @@
 
 Tôi xây dựng mô hình phân loại bưu kiện trên băng chuyền bằng camera USB, Raspberry Pi 5 và YOLOv8. Kết quả nhận diện được gửi qua Serial tới Arduino Uno để điều khiển hai servo gạt. Nút nhấn vật lý, màn hình OLED và video stream hỗ trợ vận hành, giám sát trực tiếp trên mô hình.
 
+## Quá trình phát triển
+
+| Mốc trong repo | Nội dung | Thay đổi so với mốc trước |
+| --- | --- | --- |
+| [27/11/2026 — công bố mã nguồn](https://github.com/nghlaren/Smart-parcel-sorting/tree/46cef65) | Ứng dụng Raspberry Pi và firmware Arduino trong `code v4/`, model `best_v2.pt`, hướng dẫn chạy từ gốc repo | Đây là bản v4 được đưa lên GitHub. Lịch sử repo hiện không có nguồn v1–v3 để đối chiếu từng cải tiến trước đó. |
+| [27/11/2026 — bổ sung tài liệu và phụ thuộc](https://github.com/nghlaren/Smart-parcel-sorting/commit/a6be7f1) | README mô tả 7 lớp, tracker/voting, ánh xạ cổng gạt, dữ liệu đánh giá, cấu hình chân và cài đặt; thêm requirements.txt | Hoàn thiện hướng dẫn tái lập bản v4; không coi việc viết lại README là thay đổi thuật toán. |
+| [08/12/2026 — bổ sung tư liệu](https://github.com/nghlaren/Smart-parcel-sorting/commit/e89c5a0) | Thêm ba ảnh trong `docs/images/` | Bổ sung tư liệu hình ảnh; không thay mã ứng dụng v4 hoặc firmware Arduino. |
+
+[README ban đầu](https://github.com/nghlaren/Smart-parcel-sorting/blob/46cef65/README.md) vẫn lưu mô tả nền tảng và cách chạy. Nội dung hướng dẫn đó được giữ trong phần **Cài đặt và vận hành** hiện tại.
+
 ## Chức năng chính
 
 - Nhận diện **7 loại bưu kiện** bằng YOLOv8 và phân thành ba luồng: lỗi hình dạng/chất liệu, lỗi màu sắc, hoặc đi thẳng.
